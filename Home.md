@@ -2,7 +2,7 @@
 
 Follow documentation [Here](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-quickstart) to create Bot Service. Eventually you should see you Bot Service in the list (with main End Point and other options) as in image below.
 
-![index](https://github.com/Boriszn/Status.Bot/blob/develop/assets/img/StatusBotListIndex.png)
+![index](https://github.com/Boriszn/Status.Bot/blob/develop/assets/img/BotList.png)
 
 ### Get Microsoft AppId and Password 
 _MicrosoftAppId _and _MicrosoftAppPassword_ options can be found in **Application settings**:
